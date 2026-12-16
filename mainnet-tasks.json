@@ -1,0 +1,118 @@
+{
+  "schema": "dogeuni-vpow-browser-demo/v1",
+  "network": "dogecoin-mainnet",
+  "shard": {
+    "shard_id": "dogeuni-kb-v1",
+    "model_id": "bge-m3",
+    "dim": 1024,
+    "vec_count": 40,
+    "metric": 1,
+    "merkle_root": "27a30b983676deecf84ff6d316602a0114302afb4fbf48cb5f63f7a4dd87b377",
+    "block_number": 6499170,
+    "reveal_txid": "b8ee57688fdb5daeb6dbcf46771bd0dba35523e45a192bc01ac250d1612a1f93",
+    "vshard_url": "https://raw.githubusercontent.com/matsusong/dogeuni-shards/main/dogeuni-kb-v1.vshard",
+    "docs_url": "https://raw.githubusercontent.com/matsusong/dogeuni-shards/main/dogeuni-kb-v1.txt"
+  },
+  "mainnet_totals": {
+    "baseline_tasks": 4,
+    "finalized_tasks": 2,
+    "expired_tasks": 2,
+    "total_burn_cardi": 2.402
+  },
+  "presets": [
+    {
+      "kind": "mainnet_finalized_task",
+      "task_id": "90f24b9a2b85521463e6eb906d11bb795e266d083c920af862b604a6e1280b23",
+      "tx_hash": "90f24b9a2b85521463e6eb906d11bb795e266d083c920af862b604a6e1280b23",
+      "question": "How does Multi-Device Joint Mining protect private keys on worker nodes?",
+      "requester": "DMSMp2p4Z8aurFuTifd3FotbuVWECZxz2v",
+      "assigned_miner": "DH6ASy5UZZ9XL98YNGzqJtdNsdZapMpGzm",
+      "assign_height": 6499175,
+      "commit_tx": "991228dd69b576b495ad13a0b6104f9643f0259dbdcf4efb31c005af6b5d4ab5",
+      "commit_height": 6499179,
+      "round_height": 6499175,
+      "finalize_height": 6499189,
+      "fee_cardi": 10.0,
+      "burn_cardi": 2.0,
+      "escrow_cardi": 0.0,
+      "weight_bps": 15000,
+      "weight_multiplier": "1.50x",
+      "status": "FINALIZED",
+      "query_vec_b64": "///1BwEGA/z+/QD//f4F+f/+AAD///wKBwMA+gMEAf/////8AwD6/P4EAvgA+v/9+/v/AAT/AwL+/QL9BQL+/v8EAgEB/AL+Af7+/wIB+P8ABAYGAAT/CAL+Bf0E+gEF/QEKBAj7AwEF/ggG/v8AAQP///8AAgH8APsC+AD3/wb9/vz9/wD3+v0C/vgD/wL/AQEF/gL+BP0BAAT7+wEBBQr9/AcC+wQF/f4CAQT9BAAHBv38/wMB+QD9A/kDBf3//wQF/vwEA/37Awn++f8E/AD9Av4BAfgBAgL++vgBAgAFAv0CB/37//wBCP74AAMD//4ABf8CAQIA/gQC+AEB/wMABf8F/v4CAv/9+gAF+wUEAAH+/PkFAP8C/gL+AQH9/voE+wgA/P778AEDAwD/+gP0Bv76+QH+/AH9APj++gf9B/8I/v39/wABBv38/QD+/QP+/gIFAQH+/fwDBQH6+wH+Bv4AAgUD//4DCAEC9QL6AP4CAQL8AvIGAAcJ//7/AgMZBfz9Bv0FCQL8AgYF/gIE+/8I+wUAAgb3/gQM+gb9BQf6/wX+AgEH/v4CAQH6AwP///r/AAAC/vz+BAEFAvQDAQb+AP4FB/wE+wQDAwP/AQD+AQX+APoEA/0B/P0BBgQAAv7+/v7/A/sFAv8FA/0C+vwCBf8FAQP7+//9/wD9/v8MAf4C/P38BAQACP8A/wX//wAC+/79Cvj8AwL+Av/9/AAFBgAJ/Pv//P0A/QsI/v3+/vsEAPv9BQYE/vz+AwUC/gT/9gAAAP4BBvsC/P7+AP78Afr+Bf8CBP79AwUF/f7+//cEAQEAAPwBBQEGAf4C/QMC//4CBAIDAP8C/AQBAAD3/AAC+v77AP/+/fwB/fz5BPz+AAUF/Aj0BP7+Av3+AQEE/Qf+/vz//QL9A/7/AAEC+wEE/wUDAAEAAwH9//8E9wMAA/wBAP/9/AP6BwEE+Ar8+/sHAQEAAf7++QT//fgD/vv+BQUFAQP+BAED/QH6/f//+/z/Af8E/f//AAH+Af38/gD/BfwC7wIEBPn7A/sF//v7A/4C/gX4/wL8Av0DAf77A/sBAPgDAQH+APoCAf0C/wIGBwD++wQBAPkA/wD7AgED/gH/Afz//vsAAwMCAP3+APsD/f8C/wL5Bf4A/AMCAv38BPsB+wH//f35AgT/+An7//0EBf0A/f8CAfoE+wL8/P8BAgIF+wL7+gICAf0H/P36A/v//vgA/gD8/wL/AQIE/gT/CgL6//3+/P/+AAX9Bv4C//sA/woBAgECAAP6AQD/+QAEAP7/AAMHAQT8/v0BAAEABfkDAAP9AQABBv/+/f4BAv7/+wb//vYCBP8IA/sEAf//BwUCAg==",
+      "onchain_top5": [
+        {
+          "vec_id": 16,
+          "score": 10681
+        },
+        {
+          "vec_id": 17,
+          "score": 10093
+        },
+        {
+          "vec_id": 18,
+          "score": 10056
+        },
+        {
+          "vec_id": 39,
+          "score": 9636
+        },
+        {
+          "vec_id": 21,
+          "score": 9008
+        }
+      ]
+    },
+    {
+      "kind": "mainnet_finalized_task",
+      "task_id": "c031ca091a15c4df75ac14c055dcdae6b2f2786dafdf20fa01cb1f9b0b4109e4",
+      "tx_hash": "c031ca091a15c4df75ac14c055dcdae6b2f2786dafdf20fa01cb1f9b0b4109e4",
+      "question": "How does vpow-1 difficulty adjustment work across 10-block rounds?",
+      "requester": "DMSMp2p4Z8aurFuTifd3FotbuVWECZxz2v",
+      "assigned_miner": "DEMZQAJjdNMM9M3Sk7LAmtPdk8me6SZUm1",
+      "assign_height": 6499196,
+      "commit_tx": "be98f898e129ef4379f0bbf0df89a47782b954e62c31007fa40a05282e0248f4",
+      "commit_height": 6499203,
+      "round_height": 6499195,
+      "finalize_height": 6499213,
+      "fee_cardi": 0.01,
+      "burn_cardi": 0.002,
+      "escrow_cardi": 0.0,
+      "weight_bps": 15000,
+      "weight_multiplier": "1.50x",
+      "status": "FINALIZED",
+      "query_vec_b64": "Afr6BAH/CQEEAvoB/QEF/wADAvv6AfsBAgX9/AIE/AD79gH+BP77AAP9AAED/Pz//vgC/gL8BAL//P/7AAgBAP4G+f0DBP8FAgX6AwL//vwB/gAE/gkBAfv+/gb+/gEE/QL/BAcFBP4J+wIIAP4A/QH//fz6/AQC/wIDA/38CQT9BgH9/P71/AED/PwIBQL+A/b+BgMD//3+Agb7/wj8AwIB/P8AAQUG//4DAQAAAAIIAQX7AQMC/v7+CP8FBP4FAAL////9BAMD/QQA+QH5+/37AAUBAwABAP3+/QAG//gEAgEDBvz6Av0AAgP+Av///gEG/QEJAP/+AwQA/AEBAQQA//sCBQEAAPwBAAEJAQAGBP0B+v4H/AID/P79A/b8+/kD/Ar5/gD67P///v77/gD/AgD5AwUD//36/P37/AX///wE/vr+/QECB//5AAIA/gT+AgMB+gf9/gD/AwAA+v/9A/oE/wMABgD+/wAEAP4A+QL+BvwC+vMGAgkA/P4D/wAZAgABBPcIBfsA/v8CAv8CAQcK/gMAA/35/vwIBgP6A/4A/gH7BAgC+/z9/gT5A/3+AvwIAgEA+/kAAv4DAPoC/P37AgP+BP8C/AMBBQQC/v0G+/8B/fr5A/z7A/n+/wMA/f8F/vsBAwH/AP7+APoC/wEEBf0FBgX9AwkE/gH8BP4HAgADAAQAA/0DAP/2AAAE/AH+/P/5Bfn8+wUABP4B/wH+AgL9/QT//f/9/QMJAfb9+QIBAgD++/39/fsC+A0AAP4IAQICBAQEAgECBwAABf4A/QAAAw0EBwP//wMF/f36/vwH+wIC+vgG/gAD/v4D/AACAAIB+QYE//8C/Pv6Af7/Bf36Av/6/gT/+v77/fz8BAP7/f7+/wL5/P36B/4BBAL9AAf/AAAB/AQCBAAB/fwBAgUB///7A//7B/7/AgH7/QECAfsG/AD9AP3/AP8CAgICAPoIAQQA/vkBAgH9/PoEAAAIBfz8+wIA+wQE+wIC/wP6CP////0C/fv/+/wAAP4CBQP9/PUB8f/9//0D/wD//PwABAL+/wAFAQP7+/////37Afv++gEGAwADAAD//vwB/gD+AwEB+gH7/gL9/wL9AgUHAP/2Afn99/4CA/7/+wH//AX+//0E/vb4AwP+BgL89QH//v8AAgb9/wACAAUCAgb+/vgA/wMBAQL/AAID//0HAPz8BwQB/AP/AQEDAv4JA/v/AgL/AfwBA/8BAAEDBQEF/gj+BQH//wEAA/4A/v/6BfkFA/sE/wX7AQAD/wEE/QIEAAP/CPoI/gH7/Af/AAD6//3/Af4DAgL6BwUG/Qb//QH+APwB9gb6AP/9A/8GAf4CBPz/B/wCAQ==",
+      "onchain_top5": [
+        {
+          "vec_id": 3,
+          "score": 9506
+        },
+        {
+          "vec_id": 5,
+          "score": 9313
+        },
+        {
+          "vec_id": 1,
+          "score": 8949
+        },
+        {
+          "vec_id": 7,
+          "score": 8495
+        },
+        {
+          "vec_id": 4,
+          "score": 8313
+        }
+      ]
+    },
+    {
+      "kind": "local_bge_m3_preset",
+      "question": "How does 20% CARDI burn work on 2B AI tasks?",
+      "query_vec_b64": "+wH9Avz/AwL/Af4EAQcE+/wB+/sB/v0I/wb89wcH/P34/AH+///4AAACA/sF/v77/vsB//v8AgP//vz7AAb8AP8FAwD/+v8BAfv6B/38/QUF+wAD/gb8BPoE//4C/P0C/QIBAwMCAwH+/v4F+P4DCP8A/Pn5/P0CBQEC+v33BAT+AAEE+wT7+gYE/fgCBP76/f8G//4E/P3//P8AAgP9/wYBAgQBAgIJ////AvoABQMKBvb6AfsC+/8BAQAFBv///wIEAgIDBf0FAgX9/v4B/f//A/4FAvn/Av3++gIGAP8H/f//AvkB//3+A/8BBP7+Awb+Cf0C/QD9/AQD+fv9//4DAwMAAAgDAAD9BP0G/QH8BAP9/QMKAgAD+AD+/f74BAIE+Qj++P397f7+BP4CAPv6/f76/Pj7Afz9Af38/wL8/wQDAPkB+/4BBQUC/AH+/QMH/gUI/gQD+QEF/gD7///9BP8C+wMCAAMCA/8A/gf///z9A/n6/+8FAwUAAff8/wUaAP0DB/3///wEAQACBPwB+wEM+wH9Bf73+QAGAQX7AAH//Pz9BgUB/P//AAD9BAH++v8D/gEC/gEB/wEEAfsA/gf3+//7AwD//AQFAgYC+/76+PsBAPwG/P79//z+/QX/AAAC/v4CAgAC/wYAA/wF+vwD/gMFAgH8AAkC//oEBwQFBgEEAgH+/QUEBQT5/gL7BQUB9/0CAQD4/f7+Avz8BQAABAIDAQUI+QAH/wT/AfwDAQECBgAIAAUE/v///AsC/wUD+gACBf0HAv3/+QADAQX+/f4BAwf/AP///gIE/gH+//r9AQL9/gICAPwCB/gD/f8EBf4ABAUDAP4D/AH+AP8A/f8A/vz8/QEE/vj///z5BgMGAQj//QoBA/39AgL//QIB+wr++/z9/gT9/fz8/v/+Avv/A/7+BPf9/v4GAwL8/f79/gEAAf4A/gX+/v//+Af7AQEHAAAFBP7+AgQBAPoA/PgDBf8BAQMBAQX4AgMA/gD//f/+BQAC/gECAfr7/f8ADgL2/foD8QEBAf0A/wMD/gACAP/4/gEBBgT+/QcA/f7+CPwGA/4FCP7////9/gEB//8FBf77AP4CBP76AP/+/gD/BAD7/vz++QACAPsFAQACAgAEAP4AAP7+BAIABP8C/AH//PUBAQL+/f4ABf/8/Qj8AgD8AAEC/f0F/fn++gL7AQAGAfwE+gX5AwQHBfwH+v4BAf7+/gMCAf3+BAQABwIA/gT+BQH9Av8F//3//wIFCv3/BfwBAQEBAv4A/P/+AAYIBgn9AvwI/wH//gb/APr/APj9//0B/v8AAgb//AMAAgABCPwA+gAE/f8A/v8FAgD///v8AvwCBA=="
+    },
+    {
+      "kind": "local_bge_m3_preset",
+      "question": "How does Watcher audit catch dishonest miners?",
+      "query_vec_b64": "AwL3BPwD/gD+Bv8A/P8E/QH/Afz8+vwEBPz9+wQB//35/AL+AgX+AQIA/vsF/f3/AAECBQMBAwEA+wAAA//5BQII//n8AwMFAAH+/v4B/gEEBPkH+QgA//0ABP///P3+9v8DBgAAAvwC9wMAAwIE///8+wYCBQIBA/wE+v72AQMGAv/7/AH5Af77//4FBP0DAQEB/QH/AvwCAgME/gH5Bgz8/AX8BQUD/wMCAAf9/wILAwP+AAMA/vwAAP0ECv3+AQID+/0B/wAB+wUH/QIBAwYCAfr/Af/6+wP+//8FAQQIAQEFAPYD/vsBBAD5/wEH/vr+APz/AQD7AgT9Bf////77AwEB//4CAAL6/wX7/AIAAf3/BP0FAvwA/gIABgH8APUF9AcA+P788Pv9/gH+AwL4/Pj7/wAG+wH8/fr8/gD//v4EAQP/A/7/AAMEAvoFAwQH/wP9/f0H+gL8BAH7/QH+APkC+/r+BAL5/v0AAQP+//kJAwIAAvUCBQQJBAL/BAIb/Pj/Avz9Bv79AP0B/gQB/QIIAAj9AgL3+f4D/gn+BQT+/wP+AAEBAf4BAQH8//3+/wEBAQH//AEEAAYEBPkFAQT0AgL9A/38AQYA/gD5AAH8/wcABfkC/P0C+/r8AwL7AP39CP8DBAEDAAT//gAB/QICBP4CAwT6Av79Av/6BQMG/AEH+wYBBgkEDAYEAv8B//r9/gIABPj8AAX9/fr7//7+AQEI+vkE+wAA/AUE/PkB//oFA/8BBv/6/f7+AAQH/QT//QEC/v//AgUG+/kCAAP9AP7/AwMA/gP9//4J/f79/f4BAgH/APv+/QL//wIA/QL9AgED/wQB/wED/gID///9/QL/+v35AgAEAPkDAfv8/wL7/wMHBQX3BgMEAv0AAv8AAQT//vYI/AP/C/z7/vwD+goG/v8DAPwFBAD6AQIB/gEA/v0HAP79A//+Cf8F+wL6+wQH/QH/AQAG/AD+APoAB/sDAf4E/v8BBAMC/foC/Pv5+/0G/PsCA/z9/f4AAQEA+/3+A/v/8gUD/PoC//v/Av8E/vz+/fsBAwEDBPT/BwEA/fz8/fkABAEB/vv+/PgCAAUFAQIB+wT9Afr+/f33BwQIAAAA+vwB/voC/gYAAPkC+wD/AwD+/P4BBgEABPoD/wEDAfsD/wP6Af/9AgIA/gj7A/8IA////v7///n///0C/f4AAAME9wT//QQF+vsCAPb/Cf4DAPwD/v///gX/AAMCBAL9BgD//wH+/P4DBfz8Bf8EAQEBBAQAA/4FAgT+/AUA/gQBA/4B/wIDAAIA+v0A+gEF//oB/P7+A////wT++gMB//79/P/+BPv/B/8LBAP/AgAFBAT+/w=="
+    }
+  ]
+}
